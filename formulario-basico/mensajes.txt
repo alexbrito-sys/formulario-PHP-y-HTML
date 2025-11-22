@@ -1,0 +1,6 @@
+[2025-11-22 22:13:22] Alex Javier Brito Muñoz <alexinfo.sistemas@gmail.com>: Hola esta es una prueba de PHP
+[2025-11-22 22:19:37] Alex Javier Brito Muñoz <alexinfo.sistemas@gmail.com>: Es un segundo mensaje
+[2025-11-22 22:22:13] Luis <alexinfo.sistemas@gmail.com>: Es un segundo mensaje
+[2025-11-22 22:22:50] Luis <alexinfo.sistemas@gmail.com>: Es un segundo mensaje
+[2025-11-22 22:26:20] Marco <alexinfo.sistemas@gmail.com>: Es un tercer mensaje
+[2025-11-22 22:34:07] Matias Brito <alexinfo.sistemas@gmail.com>: Es un prueba en PHP con XAMP local

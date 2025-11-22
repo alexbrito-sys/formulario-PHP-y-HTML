@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto básico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Formulario de contacto</h1>
+
+    <!-- Mensajes de estado opcionales por query string -->
+    <?php if (isset($_GET['status']) && $_GET['status'] === 'ok'): ?>
+      <div class="alert success">¡Tu mensaje fue enviado correctamente!</div>
+    <?php elseif (isset($_GET['status']) && $_GET['status'] === 'error'): ?>
+      <div class="alert error">Hubo un problema al enviar. Intenta de nuevo.</div>
+    <?php endif; ?>
+
+    <form action="process.php" method="POST" novalidate>
+      <div class="field">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+      </div>
+
+      <div class="field">
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </main>
+</body>
+</html>
